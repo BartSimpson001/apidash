@@ -83,5 +83,23 @@ void main() {
       expect(model.formDataMapList.length, 2);
       expect(model.hasFileInFormData, true);
     });
+
+    test('HTTPVerb.query supports body and JSON serialization', () {
+      const model = HttpRequestModel(
+        method: HTTPVerb.query,
+        url: 'https://api.example.com/search',
+        bodyContentType: ContentType.json,
+        body: '{"filter": "active"}',
+      );
+
+      expect(kMethodsWithBody.contains(HTTPVerb.query), true);
+      expect(getHTTPVerb('query'), HTTPVerb.query);
+      expect(model.hasBody, true);
+      expect(model.hasJsonData, true);
+
+      final fromJson = HttpRequestModel.fromJson(model.toJson());
+      expect(fromJson.method, HTTPVerb.query);
+      expect(fromJson.body, '{"filter": "active"}');
+    });
   });
 }

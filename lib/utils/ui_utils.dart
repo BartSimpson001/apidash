@@ -56,6 +56,7 @@ Color getHTTPMethodColor(HTTPVerb? method) {
     HTTPVerb.patch => kColorHttpMethodPatch,
     HTTPVerb.delete => kColorHttpMethodDelete,
     HTTPVerb.options => kColorHttpMethodOptions,
+    HTTPVerb.query => kColorHttpMethodQuery,
     _ => kColorHttpMethodGet,
   };
   return col;

@@ -47,4 +47,5 @@ const _$HTTPVerbEnumMap = {
   HTTPVerb.patch: 'patch',
   HTTPVerb.delete: 'delete',
   HTTPVerb.options: 'options',
+  HTTPVerb.query: 'query',
 };

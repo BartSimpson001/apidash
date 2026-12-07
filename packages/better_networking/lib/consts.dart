@@ -78,7 +78,8 @@ enum HTTPVerb {
   put("PUT"),
   patch("PAT"),
   delete("DEL"),
-  options("OPT");
+  options("OPT"),
+  query("QRY");
 
   const HTTPVerb(this.abbr);
   final String abbr;
@@ -105,6 +106,7 @@ const kMethodsWithBody = [
   HTTPVerb.patch,
   HTTPVerb.delete,
   HTTPVerb.options,
+  HTTPVerb.query,
 ];
 
 const kDefaultHttpMethod = HTTPVerb.get;

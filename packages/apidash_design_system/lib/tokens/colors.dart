@@ -24,6 +24,7 @@ final kColorHttpMethodPut = Colors.amber.shade900;
 final kColorHttpMethodPatch = kColorHttpMethodPut;
 final kColorHttpMethodDelete = Colors.red.shade800;
 final kColorHttpMethodOptions = Colors.deepPurple.shade800;
+final kColorHttpMethodQuery = Colors.teal.shade800;
 
 final kColorGQL = Colors.pink.shade600;
 

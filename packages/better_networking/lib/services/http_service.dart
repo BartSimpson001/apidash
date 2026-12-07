@@ -114,6 +114,7 @@ Future<(HttpResponse?, Duration?, String?)> sendHttpRequestV1(
           case HTTPVerb.patch:
           case HTTPVerb.delete:
           case HTTPVerb.options:
+          case HTTPVerb.query:
             final request = prepareHttpRequest(
               url: requestUrl,
               method: authenticatedRequestModel.method.name.toUpperCase(),
